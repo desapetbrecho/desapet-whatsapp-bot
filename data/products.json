@@ -1,0 +1,58 @@
+{
+  "_aviso": "Produtos de EXEMPLO para demonstração. Não são anúncios reais.",
+  "categories": [
+    {
+      "id": "cat_comedouros",
+      "name": "Comedouros",
+      "products": [
+        {
+          "id": "prod_1",
+          "name": "Comedouro elevado duplo",
+          "price": "R$ 45,00",
+          "condition": "Seminovo",
+          "description": "Comedouro elevado com duas tigelas de inox. Bom para cães de porte médio."
+        },
+        {
+          "id": "prod_2",
+          "name": "Comedouro interativo",
+          "price": "R$ 30,00",
+          "condition": "Novo",
+          "description": "Comedouro em formato de labirinto, que ajuda o pet a comer mais devagar."
+        }
+      ]
+    },
+    {
+      "id": "cat_roupinhas",
+      "name": "Roupinhas",
+      "products": [
+        {
+          "id": "prod_3",
+          "name": "Moletom tamanho P",
+          "price": "R$ 25,00",
+          "condition": "Seminovo",
+          "description": "Moletom forrado para dias frios. Tamanho P."
+        },
+        {
+          "id": "prod_4",
+          "name": "Capa de chuva tamanho M",
+          "price": "R$ 35,00",
+          "condition": "Novo",
+          "description": "Capa impermeável com capuz. Tamanho M."
+        }
+      ]
+    },
+    {
+      "id": "cat_passeio",
+      "name": "Coleiras e guias",
+      "products": [
+        {
+          "id": "prod_5",
+          "name": "Peitoral com guia",
+          "price": "R$ 40,00",
+          "condition": "Seminovo",
+          "description": "Peitoral acolchoado com guia de 1,2 m. Tamanho M."
+        }
+      ]
+    }
+  ]
+}
